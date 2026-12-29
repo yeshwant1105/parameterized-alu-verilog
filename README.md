@@ -51,13 +51,13 @@ README.md
 
 ## Architecture
 
-![Architecture](docs/architecture.png)
+![Architecture](architecture.png)
 
 ---
 
 ## Waveform
 
-![Waveform](images/waveform.png)
+![Waveform](waveform.png)
 
 ---
 
